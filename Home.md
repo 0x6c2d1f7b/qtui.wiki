@@ -57,7 +57,7 @@ Here is current discharge graph measured by me, when device is in idle mode with
 
 ![hot-standby-time](https://user-images.githubusercontent.com/125125677/219827151-7fd93cc4-2827-42c0-a777-d324b491a42e.png)
 
-## Images
+## User interface
 
 ### Front page
 
