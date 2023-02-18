@@ -14,6 +14,7 @@ OOB-Comm software is small embedded Linux firmware and simple user interface. It
 
 * Linux kernel, QT based user interface
 * OOB-Comm communication software stack
+* 10 peers communication 
 * Messages point-to-point
 * Full Duplex Voice point-to-point
 * Double layered tunneling with selectable protocols
@@ -22,7 +23,6 @@ OOB-Comm software is small embedded Linux firmware and simple user interface. It
 * Simple QML based UI
 * Interacts with system via files and backend components with FIFO's
 * Still highly experimental self learning project for C++ & QML
-* 10 peers communication with messages & full duplex audio
 * WIFI and LTE connection
 * Feel free to improve this!
 
