@@ -63,4 +63,6 @@ Here is current discharge graph measured by me, when device is in idle mode with
 
 ## Demo video
 
+Bellow is link to Youtube video:
+
 [![Out-Of-Band with Pinephone](http://img.youtube.com/vi/zXR6hkyDF2g/0.jpg)](http://www.youtube.com/watch?v=zXR6hkyDF2g "Out-Of-Band with Pinephone")
