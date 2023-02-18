@@ -59,13 +59,18 @@ Here is current discharge graph measured by me, when device is in idle mode with
 
 ## Images
 
-Front page:
+### Front page
 
 <img src="https://user-images.githubusercontent.com/125125677/219826303-baf8ea1d-955d-4bdb-9b6f-8148ed9eb404.png" width="600">
 
-Messaging page:
+### Messaging page
 
 <img src="https://user-images.githubusercontent.com/125125677/219828186-c6e10ef7-b263-4ad6-970a-1a171e302e47.png" width="400">
+
+### Settings page
+
+<img src="https://user-images.githubusercontent.com/125125677/219828857-73fde360-687a-43a5-8112-b83e843da897.png" width="600">
+
 
 
 ## Demo video
