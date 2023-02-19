@@ -17,3 +17,20 @@ Create Kit for pinephone with path to your directories under buildroot directory
 **qmake**
 
     [buildroot_path]/output/host/bin/qmake
+
+## Debug
+
+Enable QT Creator application debug out with following environment variables. Set them in Build & Run -> Run -> Environment.
+
+    QT_ASSUME_STDERR_HAS_CONSOLE=1
+
+Optionally:
+
+    QML_TRACE_IMPORTS=1
+    QT_DEBUG_PLUGINS=1
+    QT_LOGGING_RULES="*.debug=true; qt.*.debug=false"
+
+Your distribution might require adjusting _qtlogging.ini_
+
+    [Rules]
+    *.debug=true
