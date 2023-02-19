@@ -20,7 +20,8 @@ Create Kit for pinephone with path to your directories under buildroot directory
 
 ## Debug
 
-Enable QT Creator application debug out with following environment variables. Set them in Build & Run -> Run -> Environment.
+Enable QT Creator application debug out with following environment variables. 
+Set them in Build & Run -> Run -> Environment.
 
     QT_ASSUME_STDERR_HAS_CONSOLE=1
 
